@@ -8,7 +8,7 @@ Welcome to the kubevirt-tdx wiki!
 
 **KubeVirt-TDX** is based on Kubevirt and add the new feature to support Intel TDX.
 
-<img width="554" alt="image" src="https://github.com/intel/kubevirt-tdx/assets/90233733/3f0dc373-3bb0-4a5b-83b6-d2817d1b74b7">
+<img width="800" alt="image" src="https://github.com/intel/kubevirt-tdx/assets/90233733/3f0dc373-3bb0-4a5b-83b6-d2817d1b74b7">
 
 
 ## Build
