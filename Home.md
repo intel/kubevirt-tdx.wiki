@@ -8,8 +8,7 @@ Welcome to the kubevirt-tdx wiki!
 
 **KubeVirt-TDX** is based on Kubevirt and add the new feature to support Intel TDX.
 
-<img width="800" alt="image" src="https://github.com/intel/kubevirt-tdx/assets/90233733/3f0dc373-3bb0-4a5b-83b6-d2817d1b74b7">
-
+<img width="700" alt="image" src="https://github.com/intel/kubevirt-tdx/assets/90233733/ff0f9946-6299-408a-af6a-a2ee8d40275d">
 
 ## Build
 Currently, KubeVirt-TDX doesn't provide any pre-built container images of KubeVirt component. Please set up your own Linux TDX repo, and then run `make rpm-deps` to generate corresponding dependencies.
