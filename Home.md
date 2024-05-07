@@ -10,9 +10,6 @@ Welcome to the kubevirt-tdx wiki!
 
 <img width="700" alt="image" src="https://github.com/intel/kubevirt-tdx/assets/90233733/ff0f9946-6299-408a-af6a-a2ee8d40275d">
 
-## Build
-Currently, KubeVirt-TDX doesn't provide any pre-built container images of KubeVirt component. Please set up your own Linux TDX repo, and then run `make rpm-deps` to generate corresponding dependencies.
-
 ## Current limitations
 
 - TDVMs do not support live-migration.
